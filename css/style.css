@@ -337,7 +337,7 @@ height: 107px;
 padding: 27px 30px;
 position: absolute;
 z-index: 999;
-border-bottom: 3px solid #6b93c8;
+border-bottom: 3px solid #b49fd7;
 }
 
 .navigation.navbar {
@@ -1170,14 +1170,21 @@ ul.social_icon li a:hover {
 
 /** end contact **/
 
-/* Flash Soccer blue header and menu */
+/* Keep Flash Soccer lavender theme */
 
 .header {
-    border-bottom: 3px solid #6b93c8 !important;
-    box-shadow: 0 0 10px rgba(107, 147, 200, 0.5) !important;
+    border-bottom: 3px solid #b49fd7 !important;
 }
 
-/* Hamburger menu lines */
-.mean-container a.meanmenu-reveal span {
-    background-color: #6b93c8 !important;
+.inner_page .header {
+    box-shadow: 0 0 10px #b49fd7 !important;
+}
+
+/* Hamburger menu */
+.navbar-toggler {
+    border-color: #b49fd7 !important;
+}
+
+.navbar-toggler-icon {
+    filter: none;
 }
